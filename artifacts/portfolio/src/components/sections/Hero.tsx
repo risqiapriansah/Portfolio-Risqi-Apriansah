@@ -70,7 +70,7 @@ export function Hero() {
               <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
             </button>
             <a
-              href="https://drive.google.com/file/d/1q9q4okfxWLTXd2eK5aVBy13eLbLhaH6d/view?usp=drivesdk"
+              href="https://drive.google.com/file/d/1nOPf6d4D4UA3dNu2kPMMyiZtyQeeEE6z/view?usp=drivesdk"
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-4 rounded-full bg-transparent border border-slate-700 text-slate-100 font-bold text-lg hover:bg-slate-800 hover:border-slate-600 transition-all flex items-center gap-2"

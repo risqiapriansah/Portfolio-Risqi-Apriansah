@@ -77,6 +77,17 @@ const projects = [
     image: pojokImg,
   },
   {
+    id: 9,
+    title: "Digital Office Administration Project",
+    category: "Administration",
+    description: "Dummy project containing correspondence and record keeping tasks as well as creating an administration dashboard.",
+    tags: ["Administration", "Spreadsheets", "Detail-Oriented", "Time Management"],
+    duration: "Lifetime",
+    role: "Staff Administrasi (Dummy Project)",
+    impact: "",
+    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
+  },
+  {
     id: 4,
     title: "Traditional Games & Parenting Initiative",
     category: "Articles",
@@ -89,7 +100,7 @@ const projects = [
   },
 ];
 
-const filters = ["All", "Sosial Media Design", "Articles", "College Project", "Other"];
+const filters = ["All", "Sosial Media Design", "Articles", "College Project", "Administration", "Other"];
 
 export function Projects() {
   const [activeFilter, setActiveFilter] = useState("All");
