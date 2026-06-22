@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "IR8KE7UhusI5PnBNe1Xxo"
+uri = "file://portfolio-data.json"
+type = "unspecified"
+title = "portfolio-data.json — Data lengkap portfolio Risqi"

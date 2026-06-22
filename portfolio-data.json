@@ -1,0 +1,206 @@
+{
+  "profile": {
+    "name": "Risqi Apriansah",
+    "tagline": "Management Graduate",
+    "subtitle": "Marketing, Customer Service, And Administration Enthusiast",
+    "bio": [
+      "I'm Risqi Apriansah, a Management graduate from Halu Oleo University (GPA 3.91) with interests in Customer Service, Marketing, and Administrative roles.",
+      "Through internships, volunteer experiences, and continuous learning, I have developed strong teamwork, communication, and organizational skills. I am familiar with Canva, Figma, and Microsoft Office, and I am always enthusiastic about learning new things and taking on new challenges.",
+      "My goal is to contribute value while continuously growing both professionally and personally."
+    ],
+    "location": "Kendari, Indonesia",
+    "gpa": "3.91",
+    "university": "Halu Oleo University",
+    "degree": "Management"
+  },
+
+  "contact": {
+    "email": "risqi.smpnh@gmail.com",
+    "whatsapp": "+62 812 4562 0754",
+    "whatsapp_url": "https://wa.me/6281245620754",
+    "linkedin": "Risqi Apriansah",
+    "linkedin_url": "https://www.linkedin.com/in/risqi-apriansah",
+    "location": "Kendari, Indonesia"
+  },
+
+  "links": {
+    "resume": "https://drive.google.com/file/d/1nOPf6d4D4UA3dNu2kPMMyiZtyQeeEE6z/view?usp=drivesdk",
+    "project_administration": "https://drive.google.com/file/d/1tB_5UGqNKyDh7Z40Y29LWgGQlaQB7dUV/view?usp=drivesdk",
+    "project_creative": "https://drive.google.com/file/d/1Kl5L5VWjYKZDjtRDpn8t1PiGCYpv5d7R/view?usp=drivesdk"
+  },
+
+  "stats": [
+    { "value": "1+",  "label": "Years Experience" },
+    { "value": "100+","label": "Design Completed" },
+    { "value": "5+",  "label": "Internship & Volunteer" }
+  ],
+
+  "skills": {
+    "soft_skills": [
+      "Commitment",
+      "Detail-Oriented",
+      "Time Management",
+      "Teamwork",
+      "Fast Learner",
+      "Customer Service"
+    ],
+    "tools": [
+      "Canva",
+      "Figma",
+      "Google Spreadsheets",
+      "Microsoft Excel",
+      "Microsoft Word",
+      "CapCut",
+      "Trello",
+      "Notion",
+      "Medium"
+    ]
+  },
+
+  "projects": [
+    {
+      "id": 1,
+      "title": "Urology Expert Social Media Campaign",
+      "category": "Sosial Media Design",
+      "description": "Designing engaging social media content to promote urological health awareness and medical services.",
+      "tags": ["Communication", "Canva", "Team Work", "Digital Marketing"],
+      "duration": "3 Months",
+      "role": "Graphic Designer Intern"
+    },
+    {
+      "id": 2,
+      "title": "Gaiavera Product Marketing Campaign",
+      "category": "Sosial Media Design",
+      "description": "A visual branding and marketing campaign for Gaiavera Aloe Vera Gel.",
+      "tags": ["Communication", "Canva", "Team Work", "Digital Marketing"],
+      "duration": "3 Months",
+      "role": "Graphic Designer Intern"
+    },
+    {
+      "id": 3,
+      "title": "Sunflower Nails Booking Platform",
+      "category": "College Project",
+      "description": "A user-friendly website prototype that helps customers browse nail art catalogs, schedule appointments, and manage bookings effortlessly.",
+      "tags": ["Case Study", "Design", "Team Work"],
+      "duration": "1 Month",
+      "role": "Group Leader & Editor"
+    },
+    {
+      "id": 4,
+      "title": "Published Short Story Collection",
+      "category": "Other",
+      "description": "Three short stories selected and published in anthology books by three different independent publishers.",
+      "tags": ["Microsoft Word", "Time Management", "Commitment"],
+      "duration": "Lifetime",
+      "role": "Writer"
+    },
+    {
+      "id": 5,
+      "title": "KKN Anaiwoi Creative Documentation",
+      "category": "College Project",
+      "description": "Managing publication, documentation, and creative design to strengthen the visibility and communication of KKN activities.",
+      "tags": ["Canva", "Figma", "Graphic Design", "Team Work", "Detail-Oriented"],
+      "duration": "1 Month",
+      "role": "Pubdekdok"
+    },
+    {
+      "id": 6,
+      "title": "Pojok Mejakursi Educational Content Design",
+      "category": "Sosial Media Design",
+      "description": "Creating engaging visual content to support final-year students in learning, career preparation, and academic development.",
+      "tags": ["Digital Marketing", "Canva", "Figma", "Team Work", "Communication"],
+      "duration": "3 Months",
+      "role": "Content Designer Intern"
+    },
+    {
+      "id": 7,
+      "title": "Digital Office Administration Project",
+      "category": "Administration",
+      "description": "Dummy project containing correspondence and record keeping tasks as well as creating an administration dashboard.",
+      "tags": ["Administration", "Spreadsheets", "Detail-Oriented", "Time Management"],
+      "duration": "Lifetime",
+      "role": "Staff Administrasi (Dummy Project)"
+    },
+    {
+      "id": 8,
+      "title": "Traditional Games & Parenting Initiative",
+      "category": "Articles",
+      "description": "Creating educational website article that encourages family engagement through traditional games and parenting insights.",
+      "tags": ["Communication", "Microsoft Word", "Team Work", "Time Management"],
+      "duration": "1 Year",
+      "role": "Volunteer Web Content Writer"
+    }
+  ],
+
+  "experience": [
+    {
+      "role": "Website Content Writer",
+      "company": "Traditional Games Return",
+      "period": "Des 2024 – Nov 2025",
+      "type": "Volunteer"
+    },
+    {
+      "role": "Graphic Designer Intern",
+      "company": "ScaleUpUKM",
+      "period": "Apr 2025 – July 2025",
+      "type": "Internship"
+    },
+    {
+      "role": "Graphic Designer Intern",
+      "company": "PT. Agro Mulia Internasional",
+      "period": "Apr 2025 – July 2025",
+      "type": "Internship"
+    },
+    {
+      "role": "Graphic Designer",
+      "company": "PT. Solusi Administrasi Hukum",
+      "period": "Des 2024 – Mar 2025",
+      "type": "Internship"
+    },
+    {
+      "role": "Social Media Specialist",
+      "company": "Komunitas Divija",
+      "period": "Jan 2025 – Mar 2025",
+      "type": "Volunteer"
+    },
+    {
+      "role": "Creative And Design",
+      "company": "Komunitas Divija",
+      "period": "Okt 2024 – Des 2024",
+      "type": "Volunteer"
+    },
+    {
+      "role": "Content Designer",
+      "company": "PT. Pojok Mejakursi Edukasi",
+      "period": "Jun 2024 – Sept 2024",
+      "type": "Internship"
+    }
+  ],
+
+  "testimonials": [
+    {
+      "id": 1,
+      "text": "Risqi is proactive, he's often proposing fresh ideas and innovative improvements that substantially enrich our deliverables. He's also demonstrated openness to feedback, utilizing it as an opportunity to continuously grow and refine his work. In addition, his commitment to timelines and profesionalism ensures all tasks are completed to a high standard of quality.",
+      "author": "Aisyaaliy Prianto",
+      "role": "Ex-Manager Divija Creative And Design Division"
+    },
+    {
+      "id": 2,
+      "text": "Beyond his technical skills, Risqi consistently delivered high-quality work, managed progress effectively in weekly meetings, and maintained a strong alignment with our brand identity. His ability to translate ideas into compelling visuals makes him a valuable asset to any creative or marketing team. I highly recommend him for roles in content design, branding, and social media marketing!",
+      "author": "Tasya Augustiya",
+      "role": "CEO of Pojok MejaKursi"
+    },
+    {
+      "id": 3,
+      "text": "Throughout his internship, Risqi consistently demonstrated strong creativity, a high sense of responsibility, and impressive design skills for an intern. He effectively translated concepts into engaging visuals that aligned well with the company's brand identity. His designs were not only aesthetically pleasing but also impactful in delivering messages across various digital promotional needs.",
+      "author": "Jessica Veronica Silalahi",
+      "role": "Ex-Project Manager at IHM Indonesia"
+    },
+    {
+      "id": 4,
+      "text": "Risqi adalah pribadi yang tepat waktu, kreatif dan mampu mengemban tanggungjawab menulis. Selama kurang lebih 1 tahun bergabung menjadi penulis www.tgrcampaign.com, Risqi telah menyelesaikan 7 artikel riset tentang permainan tradisional.",
+      "author": "Traditional Games Return",
+      "role": "Social Culture Community"
+    }
+  ]
+}
