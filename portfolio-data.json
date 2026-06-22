@@ -30,9 +30,9 @@
   },
 
   "stats": [
-    { "value": "1+",  "label": "Years Experience" },
-    { "value": "100+","label": "Design Completed" },
-    { "value": "5+",  "label": "Internship & Volunteer" }
+    { "value": "1+", "label": "Years Experience" },
+    { "value": "100+", "label": "Design Completed" },
+    { "value": "5+", "label": "Internship & Volunteer" }
   ],
 
   "skills": {
@@ -99,7 +99,13 @@
       "title": "KKN Anaiwoi Creative Documentation",
       "category": "College Project",
       "description": "Managing publication, documentation, and creative design to strengthen the visibility and communication of KKN activities.",
-      "tags": ["Canva", "Figma", "Graphic Design", "Team Work", "Detail-Oriented"],
+      "tags": [
+        "Canva",
+        "Figma",
+        "Graphic Design",
+        "Team Work",
+        "Detail-Oriented"
+      ],
       "duration": "1 Month",
       "role": "Pubdekdok"
     },
@@ -108,7 +114,13 @@
       "title": "Pojok Mejakursi Educational Content Design",
       "category": "Sosial Media Design",
       "description": "Creating engaging visual content to support final-year students in learning, career preparation, and academic development.",
-      "tags": ["Digital Marketing", "Canva", "Figma", "Team Work", "Communication"],
+      "tags": [
+        "Digital Marketing",
+        "Canva",
+        "Figma",
+        "Team Work",
+        "Communication"
+      ],
       "duration": "3 Months",
       "role": "Content Designer Intern"
     },
@@ -117,7 +129,12 @@
       "title": "Digital Office Administration Project",
       "category": "Administration",
       "description": "Dummy project containing correspondence and record keeping tasks as well as creating an administration dashboard.",
-      "tags": ["Administration", "Spreadsheets", "Detail-Oriented", "Time Management"],
+      "tags": [
+        "Administration",
+        "Spreadsheets",
+        "Detail-Oriented",
+        "Time Management"
+      ],
       "duration": "Lifetime",
       "role": "Staff Administrasi (Dummy Project)"
     },
@@ -126,7 +143,12 @@
       "title": "Traditional Games & Parenting Initiative",
       "category": "Articles",
       "description": "Creating educational website article that encourages family engagement through traditional games and parenting insights.",
-      "tags": ["Communication", "Microsoft Word", "Team Work", "Time Management"],
+      "tags": [
+        "Communication",
+        "Microsoft Word",
+        "Team Work",
+        "Time Management"
+      ],
       "duration": "1 Year",
       "role": "Volunteer Web Content Writer"
     }
